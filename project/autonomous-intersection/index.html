@@ -8,7 +8,7 @@
   <title>Autonomous Intersection | Zhengbing He</title>
   <meta
     name="description"
-    content="Zhengbing He's research on signal-free cooperative autonomous intersections, including all-direction turn lanes, connected and autonomous vehicle coordination, conflict avoidance, entry-time scheduling, trajectory optimization, Monte Carlo Tree Search, lane change-free road transportation systems, on- and off-ramp cooperation, and demand-responsive automated pedestrian shuttles."
+    content="Zhengbing He's research on signal-free cooperative autonomous intersections, including all-direction turn lanes, connected and autonomous vehicle coordination, conflict avoidance, entry-time scheduling, trajectory optimization, Monte Carlo Tree Search, lane change-free road transportation systems, on- and off-ramp cooperation, demand-responsive automated pedestrian shuttles, and the tradeoff between mobility and sustainability."
   />
 
   <style>
@@ -76,7 +76,7 @@
       </figure>
 
       <p>
-        Our work develops the autonomous-intersection concept through the four following studies:
+        Our work develops the autonomous-intersection concept through the following five studies:
       </p>
 
       <ul class="work-list">
@@ -91,6 +91,9 @@
         </li>
         <li>
           We <strong class="emphasis">extended it to pedestrian mobility</strong> by designing an automated pedestrian shuttle service. Demand-responsive route planning, vehicle scheduling, trajectory optimization, and a rolling-horizon strategy enable pedestrians to cross safely while preserving continuous vehicle flow and imposing only minor delays on main-lane traffic<sup class="citation-sup">[4]</sup>.
+        </li>
+        <li>
+          We <strong class="emphasis">modeled and quantified the tradeoff between mobility and sustainability</strong> using a bi-objective optimization model that jointly minimizes travel time and an acceleration-based proxy for fuel consumption. The results show that this tradeoff depends on control strategies and operational constraints. The concept of <strong class="emphasis">acceleration debt</strong> explains how energy lost during forced deceleration must be repaid: minimizing delays and speed variations can enable simultaneous improvements in mobility and sustainability<sup class="citation-sup">[5]</sup>.
         </li>
       </ul>
     </section>
@@ -190,6 +193,29 @@
         </div>
       </div>
 
+      <div class="paper featured-paper">
+        <figure>
+          <img
+            src="images/tradeoff.png"
+            alt="Mobility and sustainability tradeoff at autonomous intersections"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+        <div class="featured-paper-content">
+          <div class="paper-title">
+            <span class="paper-index">[5]</span>On the Tradeoff at Autonomous Intersections: Mobility Versus Sustainability
+          </div>
+          <div class="paper-meta">
+            Haoran Jiang, Yingying Zhao, Yan Li, Yangsheng Jiang, Zhihong Yao, <strong>Zhengbing He</strong> · IEEE Transactions on Intelligent Transportation Systems · 27(12):15913–15936 · 2026
+          </div>
+          <div class="paper-links">
+            <a href="https://doi.org/10.1109/TITS.2026.3739120" target="_blank" rel="noopener noreferrer">Link</a>
+            <button onclick="copyText(bibtexJiang2026Tradeoff)">Copy BibTeX</button>
+          </div>
+        </div>
+      </div>
+
     </section>
 
     <section>
@@ -254,6 +280,17 @@
   pages = {163--183},
   isbn = {978-1-83953-025-8},
   doi = {10.1049/PBTR026E_ch8}
+}`;
+
+    const bibtexJiang2026Tradeoff = `@article{Jiang2026AutonomousIntersectionTradeOff,
+  title = {On the Tradeoff at Autonomous Intersections: Mobility Versus Sustainability},
+  author = {Jiang, Haoran and Zhao, Yingying and Li, Yan and Jiang, Yangsheng and Yao, Zhihong and He, Zhengbing},
+  journal = {IEEE Transactions on Intelligent Transportation Systems},
+  volume = {27},
+  number = {12},
+  pages = {15913--15936},
+  year = {2026},
+  doi = {10.1109/TITS.2026.3739120}
 }`;
 
     function copyText(text) {
