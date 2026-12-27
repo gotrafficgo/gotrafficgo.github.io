@@ -11,10 +11,10 @@
     }
   </script>
 
-  <title>Brain-Driving: EEG, Driving Behavior and Driver State | Zhengbing He</title>
+  <title>Brain Driving | Zhengbing He</title>
   <meta
     name="description"
-    content="How EEG relates to driving behavior, how Brain Driving predicts an individual driver's speed, and how EAPF-Net combines physiological signals to recognize driver state in manual and automated driving."
+    content="We use electroencephalography (EEG) to study how drivers choose their speed and to detect distraction in manual and automated driving."
   />
 
   <style>
@@ -29,31 +29,24 @@
     p { margin-top: 0; }
     section { margin-bottom: 24px; padding: 28px; border-radius: 14px; background: #fff; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06); }
     footer { margin-top: 36px; color: #777; font-size: 0.9rem; text-align: center; }
-    .back-link, .citation-link, .paper-links a, .paper-links button { color: #0969da; }
+    .back-link, .paper-links a, .paper-links button { color: #0969da; }
     .back-link { display: inline-block; margin-bottom: 24px; font-size: 0.95rem; text-decoration: none; }
     .emphasis { color: #8b0000; }
-    .overview { display: grid; grid-template-columns: 1fr 1fr; column-gap: 36px; align-items: center; }
-    .overview-copy { grid-row: span 2; }
-    .overview-copy p:last-child { margin-bottom: 0; }
-    .citation-link { text-underline-offset: 3px; }
-    .featured-paper h3 { margin: 0 0 6px; font-size: 1.15rem; line-height: 1.35; }
-    .featured-paper + .featured-paper { border-top: 1px solid #eaeaea; padding-top: 24px; }
+    .citation-sup { font-size: 0.75em; line-height: 0; }
+    .work-list { margin: 12px 0 0; padding-left: 22px; }
+    .work-list li { margin-bottom: 10px; }
     .featured-paper { display: -webkit-box; display: flex; gap: 24px; align-items: center; min-width: 0; }
-    .featured-paper figure { flex: 0 0 24%; max-width: 300px; min-width: 0; margin: 0; }
-    .featured-paper img { display: block; width: 100%; border-radius: 8px; }
+    .featured-paper figure { -webkit-box-flex: 0; flex: 0 0 20%; height: 160px; min-width: 0; margin: 0; overflow: hidden; border: 1px solid #eaeaea; border-radius: 10px; background: #fff; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08); }
+    .featured-paper img { display: block; width: 100%; height: 100%; object-fit: contain; }
     .featured-paper-content { -webkit-box-flex: 1; flex: 1 1 auto; min-width: 0; }
-    .featured-paper details { margin-bottom: 16px; }
-    .featured-paper summary { color: #0969da; cursor: pointer; }
-    .featured-paper details p { margin: 8px 0 0; }
-    .paper { min-width: 0; scroll-margin-top: 16px; }
-    .paper:not(:last-child) { margin-bottom: 20px; }
-    .paper-title { margin-bottom: 4px; font-weight: 700; }
+    .paper { min-width: 0; margin-bottom: 20px; }
+    .paper-title { margin: 0 0 4px; font-size: 1rem; font-weight: 700; }
     .paper-index, .paper-meta { color: #666; }
     .paper-index { margin-right: 6px; font-weight: 700; }
     .paper-meta { margin-bottom: 6px; font-size: 0.95rem; }
     .paper-links a, .paper-links button { -webkit-appearance: none; appearance: none; display: inline-block; margin-right: 14px; margin-bottom: 8px; padding: 0; border: 0; background: none; font: inherit; font-weight: 500; text-decoration: none; cursor: pointer; }
-    .feature-video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; align-self: end; border: 1px solid #eaeaea; border-radius: 10px; background: #000; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08); }
-    .video-fallback { margin: 10px 0 0; align-self: start; color: #666; font-size: 0.9rem; text-align: center; }
+    .feature-video { display: block; width: 80%; height: auto; aspect-ratio: 16 / 9; margin: 20px auto 0; border: 1px solid #eaeaea; border-radius: 10px; background: #000; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08); }
+    .video-fallback { margin: 10px 0 22px; color: #666; font-size: 0.9rem; text-align: center; }
     .video-fallback a { color: #0969da; }
     html.video-embed,
     html.video-embed body { width: 100%; height: 100%; overflow: hidden; background: #000; }
@@ -64,16 +57,13 @@
     html.video-embed .container > section:first-of-type > :not(.feature-video) { display: none; }
     html.video-embed .container > section:first-of-type { display: block; width: 100%; height: 100%; margin: 0; padding: 0; border-radius: 0; box-shadow: none; }
     html.video-embed .feature-video { display: block; width: 100%; height: 100%; margin: 0; border: 0; border-radius: 0; box-shadow: none; }
-    @media (max-width: 960px) {
-      .overview { display: block; }
-      .overview-copy { margin-bottom: 20px; }
-    }
     @media (max-width: 600px) {
       .container { padding: 32px 16px; }
       section { padding: 22px; }
       h1 { font-size: 1.9rem; }
+      .feature-video { width: 100%; }
       .featured-paper { display: block; }
-      .featured-paper figure { margin: 0 auto 16px; }
+      .featured-paper figure { width: 100%; height: 180px; margin-bottom: 16px; }
     }
   </style>
 </head>
@@ -82,22 +72,17 @@
   <main class="container">
     <header>
       <a class="back-link" href="https://www.GoTrafficGo.com">← Back to main page</a>
-      <h1>Brain-Driving: EEG, Driving Behavior and Driver State</h1>
+      <h1>Brain Driving</h1>
     </header>
 
-    <section class="overview">
-      <div class="overview-copy">
-        <h2>What can brain activity tell us about a driver?</h2>
-        <p>
-          When the car ahead slows down, one driver brakes early while another waits. To study how drivers respond to the same situation, we record brain activity alongside changes in vehicle speed and spacing.
-        </p>
-        <p>
-          We began by studying the relationship between electroencephalography (EEG) signals and <a class="citation-link" href="#behavior">everyday driving behavior</a> in a simulator. In <a class="citation-link" href="#speed">Brain Driving</a>, we combined EEG with information about surrounding traffic to predict the speed an individual driver would choose.
-        </p>
-        <p>
-          What changes when the car brakes automatically? Distraction can delay a driver’s response at the wheel. When the driver supervises an automated system, distraction can also make it harder to spot a problem and take over. We developed <a class="citation-link" href="#eapf-net">EAPF-Net</a> to recognize the driver’s state in both situations.
-        </p>
-      </div>
+    <section>
+      <h2>Overview</h2>
+
+      <p>
+        When the vehicle ahead slows down, one driver may brake immediately while another lets the gap narrow before responding.
+        We use <strong class="emphasis">electroencephalography (EEG) to connect brain activity with driving behavior</strong> and study why drivers respond differently to similar traffic conditions.
+        When automation controls the car’s speed, the driver must still monitor the road and be ready to take over. Can physiological signals help us detect distraction in both roles?
+      </p>
 
       <iframe
         id="brainDrivingVideo"
@@ -109,15 +94,28 @@
         allowfullscreen
       ></iframe>
       <p class="video-fallback">
-        Video not playing? Watch it directly on
         <a href="https://www.youtube.com/watch?v=lnkLH9a-5wU" target="_blank" rel="noopener noreferrer">YouTube</a>
-        or
-        <a href="https://www.bilibili.com/video/BV1WUq7Y9E8k/" target="_blank" rel="noopener noreferrer">Bilibili</a>.
+        ·
+        <a href="https://www.bilibili.com/video/BV1WUq7Y9E8k/" target="_blank" rel="noopener noreferrer">Bilibili</a>
       </p>
+
+      <p>Our three studies trace this shift from predicting how people drive to recognizing their state behind the wheel.</p>
+
+      <ul class="work-list">
+        <li>
+          We first recorded EEG alongside vehicle movements in a driving simulator. During ordinary driving, <strong class="emphasis">beta-band brain activity</strong> varied with speed, acceleration and the gap to the vehicle ahead<sup class="citation-sup">[1]</sup>.
+        </li>
+        <li>
+          We then developed <strong class="emphasis">Brain Driving</strong> to predict how individual drivers adjust their speed when following another vehicle. In experiments with 133 participants, the model combined each driver’s EEG patterns with information about the changing traffic scene<sup class="citation-sup">[2]</sup>.
+        </li>
+        <li>
+          We extended this work to <strong class="emphasis">driver distraction on real roads</strong>. In both manual and automated driving, 43 participants drove under normal conditions and while performing a 2-back memory task. EAPF-Net used heart and muscle signals to refine its interpretation of EEG, distinguishing the four combinations of driving mode and task with 83.65% accuracy<sup class="citation-sup">[3]</sup>.
+        </li>
+      </ul>
     </section>
 
     <section>
-      <h2>Studies and Publications</h2>
+      <h2>Publications</h2>
 
       <article class="paper featured-paper" id="behavior">
         <figure>
@@ -129,11 +127,9 @@
           />
         </figure>
         <div class="featured-paper-content">
-          <h3 class="emphasis">How does brain activity vary as people drive?</h3>
-          <p>In a driving simulator, we recorded EEG while participants drove through repeatable traffic scenarios. Activity in the beta frequency band was closely associated with speed, acceleration and headway, the gap a driver keeps behind the vehicle ahead.</p>
-          <div class="paper-title">
+          <h3 class="paper-title">
             <span class="paper-index">[1]</span>Exploring the Relationship Between Electroencephalography (EEG) and Ordinary Driving Behavior: A Simulated Driving Study
-          </div>
+          </h3>
           <div class="paper-meta">
             Liu Yang, <strong>Zhengbing He</strong>, Wei Guan, Shixiong Jiang · Transportation Research Record · 2672(37):172–180 · 2018
           </div>
@@ -154,11 +150,9 @@
           />
         </figure>
         <div class="featured-paper-content">
-          <h3 class="emphasis">Can we predict the speed an individual driver will choose?</h3>
-          <p>We tested Brain Driving with 133 participants. The model pairs patterns extracted from each driver’s EEG with a representation of the changing traffic scene. Together, these inputs help the model predict how that driver adjusts speed while following another vehicle.</p>
-          <div class="paper-title">
+          <h3 class="paper-title">
             <span class="paper-index">[2]</span>Brain Driving: Personalizing Vehicle Speed with DR-EEG Decoding and Situational Embeddings
-          </div>
+          </h3>
           <div class="paper-meta">
             Peihao Li, Geqi Qi, Xuedong Yan, Shuo Zhao, Lin Hu, <strong>Zhengbing He</strong>, Wei Guan · IEEE Transactions on Intelligent Vehicles · 10(3):1658–1677 · 2025
           </div>
@@ -181,28 +175,9 @@
           />
         </figure>
         <div class="featured-paper-content">
-          <h3 class="emphasis">Can physiological signals reveal distraction in both manual and automated driving?</h3>
-          <p>
-            In an on-road study, 43 participants drove in both manual and automated modes. In each mode, we compared normal driving with driving while performing a 2-back memory task. The two driving modes and two task conditions gave us <strong>four states to distinguish</strong>.
-          </p>
-          <p>
-            <strong>EAPF-Net</strong> learns how signals from different EEG channels relate to one another. It then uses electrical activity from the heart (ECG) and muscles (EMG) to adjust how it interprets individual features of brain activity.
-          </p>
-          <p>
-            Across repeated runs, EAPF-Net achieved <strong>83.65% accuracy</strong>, 82.85% macro-F1 and 95.91% AUC. It outperformed the strongest competing fusion model by 2.63 percentage points in accuracy and 3.91 points in macro-F1.
-          </p>
-          <details>
-            <summary>Which parts of the model mattered most?</summary>
-            <p>
-              In controlled comparisons, graph attention across EEG channels contributed the most to performance. ECG and EMG worked best as context for interpreting EEG. EAPF-Net uses a bounded feature-wise linear modulation (FiLM) gate to limit how much these signals can adjust each EEG feature.
-            </p>
-            <p>
-              We also tested 16 ways of perturbing the sensor signals at inference time. EAPF-Net had the highest average macro-F1 across these tests among the models we evaluated.
-            </p>
-          </details>
-          <div class="paper-title">
+          <h3 class="paper-title">
             <span class="paper-index">[3]</span>EAPF-Net: EEG-Anchored Physiological Fusion with Feature-Wise Modulation for Driver-State Recognition across Manual and Automated Driving
-          </div>
+          </h3>
           <div class="paper-meta">
             Zhentao Dong, Geqi Qi, Shi-Teng Zheng, Rui Jiang, Wei Guan, <strong>Zhengbing He</strong> · Transportation Research Part C · 196:106238 · 2027
           </div>
